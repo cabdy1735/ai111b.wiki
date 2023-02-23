@@ -1,1 +1,1 @@
-[code][https://github.com/cabdy1735/ai111b/blob/main/hw1/homework1.py]
+[code](https://github.com/cabdy1735/ai111b/blob/main/hw1/homework1.py)
